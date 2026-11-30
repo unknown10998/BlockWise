@@ -1,4 +1,6 @@
-# BlockWise
+# ChunkOwl
+
+ChunkOwl was formerly known as BlockWise. The public brand has changed, but the GitHub repository and existing GitHub Pages address retain their previous technical names until a separately approved URL migration.
 
 A lightweight, responsive Minecraft guides-and-tools website built with plain HTML, CSS, and JavaScript. No build step, package manager, paid API, or external library is required.
 

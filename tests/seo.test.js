@@ -52,7 +52,7 @@ test('the homepage declares only a truthful WebSite structured-data description'
   const data = JSON.parse(match[1]);
   assert.equal(data['@type'], 'WebSite');
   assert.equal(data.url, base);
-  assert.equal(data.name, 'BlockWise');
+  assert.equal(data.name, 'ChunkOwl');
 });
 
 test('every public page has a unique descriptive title and useful meta description', () => {
@@ -61,7 +61,7 @@ test('every public page has a unique descriptive title and useful meta descripti
     const html = fs.readFileSync(path.join(root, page), 'utf8');
     const title = html.match(/<title>([^<]+)<\/title>/)?.[1];
     assert.ok(title, 'title exists: ' + page);
-    assert.match(title, /BlockWise/);
+    assert.match(title, /ChunkOwl/);
     assert.ok(!titles.has(title), 'unique title: ' + title);
     titles.add(title);
     assert.ok(title.length < 110, 'title not excessively long: ' + page);

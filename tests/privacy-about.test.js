@@ -9,7 +9,7 @@ const read = (file) => fs.readFileSync(path.join(root, file), "utf8");
 
 test("privacy policy is a crawlable public page with a canonical URL", () => {
   const privacy = read("privacy.html");
-  assert.match(privacy, /<title>Privacy Policy — BlockWise<\/title>/);
+  assert.match(privacy, /<title>Privacy Policy — ChunkOwl<\/title>/);
   assert.match(privacy, /<link rel="canonical" href="https:\/\/unknown10998\.github\.io\/BlockWise\/privacy\.html">/);
   assert.match(privacy, /<h1>Privacy Policy<\/h1>/);
   assert.match(privacy, /Advertising is <strong>not active<\/strong>/);
