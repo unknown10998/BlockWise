@@ -1,5 +1,7 @@
 # BlockWise project context
 
+ChunkOwl was formerly known as BlockWise. The public brand changes in this candidate; the GitHub repository and GitHub Pages address retain their previous technical names until a separately approved URL migration.
+
 ## Goal
 
 BlockWise is a free, beginner-friendly Minecraft guides-and-tools site for ordinary Java and Bedrock survival players. It uses plain HTML, CSS, and JavaScript with no dependencies, paid APIs, or build step.

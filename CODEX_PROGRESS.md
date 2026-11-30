@@ -1,5 +1,10 @@
 # BlockWise planner progress
 
+## ChunkOwl rebrand candidate — November 29, 2026
+
+- Public page names, titles, metadata and accessible brand labels use ChunkOwl on a branch from main. GitHub Pages paths, verification file, image assets and internal identifiers remain unchanged. PR #14's unmerged guides are separate.
+- The local Node suite passed 88 tests after updating brand-specific assertions. Browser viewport, screen-reader, Lighthouse and in-game testing remain untested. No deployment or merge was performed.
+
 ## November 24 production audit — preliminary
 
 - PRs #11 and #12 were merged. Created `audit/final-production-2026-11` from `main` at `92cc99a26c222c5c942a644cb3c225c62c9061af`; GitHub Pages built this commit successfully.
